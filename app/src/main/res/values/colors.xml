@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--  Brand  -->
+    <color name="primaryBlue">#3B5BDB</color>
+    <color name="primaryBlueDark">#2F4AC4</color>
+    <!--  Background  -->
+    <color name="bgPage">#F0F2FF</color>
+    <color name="white">#FFFFFF</color>
+    <!--  Text  -->
+    <color name="textPrimary">#1A1A2E</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="textHint">#9CA3AF</color>
+    <!--  Input  -->
+    <color name="inputBorder">#E0E4F0</color>
+    <!--  Advice box  -->
+    <color name="adviceBg">#EEF2FF</color>
+    <color name="adviceBorder">#3B5BDB</color>
+    <color name="adviceTitle">#1E3A8A</color>
+    <color name="adviceText">#1E3A8A</color>
+    <!--  Divider  -->
+    <color name="divider">#F0F0F8</color>
+    <!--  Status: Sangat Kurus (ungu)  -->
+    <color name="statusSangatKurusBg">#EDE9FE</color>
+    <color name="statusSangatKurusBorder">#C4B5FD</color>
+    <color name="statusSangatKurusText">#4C1D95</color>
+    <!--  Status: Kurus (biru muda)  -->
+    <color name="statusKurusBg">#DBEAFE</color>
+    <color name="statusKurusBorder">#93C5FD</color>
+    <color name="statusKurusText">#1E3A8A</color>
+    <!--  Status: Proporsional (hijau)  -->
+    <color name="statusProporsionalBg">#D1FAE5</color>
+    <color name="statusProporsionalBorder">#6EE7B7</color>
+    <color name="statusProporsionalText">#065F46</color>
+    <!--  Status: Berat Berlebih (kuning)  -->
+    <color name="statusBerlebihBg">#FEF3C7</color>
+    <color name="statusBerlebihBorder">#FCD34D</color>
+    <color name="statusBerlebihText">#92400E</color>
+    <!--  Status: Obesitas (merah)  -->
+    <color name="statusObesitasBg">#FEE2E2</color>
+    <color name="statusObesitasBorder">#FCA5A5</color>
+    <color name="statusObesitasText">#991B1B</color>
+    <!--  Default Android  -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+</resources>

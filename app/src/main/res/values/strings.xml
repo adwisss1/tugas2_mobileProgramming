@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FitCheck</string>
+    <string name="header_subtitle">Cek proporsi dan berat badan idealmu</string>
+    <string name="section_input">Data Diri</string>
+    <string name="section_hasil">Hasil Analisis</string>
+    <string name="label_usia">Usia (tahun)</string>
+    <string name="hint_usia">Contoh: 22</string>
+    <string name="label_berat">Berat Badan (kg)</string>
+    <string name="hint_berat">Contoh: 65</string>
+    <string name="label_tinggi">Tinggi Badan (cm)</string>
+    <string name="hint_tinggi">Contoh: 170</string>
+    <string name="label_jenis_kelamin">Jenis Kelamin</string>
+    <string name="radio_laki">Laki-laki</string>
+    <string name="radio_perempuan">Perempuan</string>
+    <string name="btn_cek">Cek Proporsi Tubuh</string>
+    <string name="btn_reset">Reset</string>
+    <string name="result_bmi">Nilai BMI</string>
+    <string name="result_berat_ideal">Berat Ideal</string>
+    <string name="result_selisih">Perlu</string>
+    <string name="result_kategori">Kategori</string>
+    <string name="label_advice">Saran untuk Kamu</string>
+</resources>

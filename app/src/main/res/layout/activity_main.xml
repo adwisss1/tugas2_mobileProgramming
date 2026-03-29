@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F0F2FF" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <!--  HEADER  -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="FitCheck" android:textSize="22sp" android:textStyle="bold" android:textColor="#FFFFFF" android:background="#3B5BDB" android:padding="20dp" android:layout_marginBottom="16dp"/>
+        <!--  INPUT: Usia  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Usia (tahun)" android:textSize="14sp" android:textColor="#333333" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etUsia" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Contoh: 22" android:inputType="number" android:padding="12dp" android:background="@android:drawable/edit_text" android:layout_marginBottom="12dp"/>
+        <!--  INPUT: Berat Badan  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Berat Badan (kg)" android:textSize="14sp" android:textColor="#333333" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etBeratBadan" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Contoh: 65" android:inputType="numberDecimal" android:padding="12dp" android:background="@android:drawable/edit_text" android:layout_marginBottom="12dp"/>
+        <!--  INPUT: Tinggi Badan  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tinggi Badan (cm)" android:textSize="14sp" android:textColor="#333333" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etTinggiBadan" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Contoh: 170" android:inputType="numberDecimal" android:padding="12dp" android:background="@android:drawable/edit_text" android:layout_marginBottom="12dp"/>
+        <!--  INPUT: Jenis Kelamin  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jenis Kelamin" android:textSize="14sp" android:textColor="#333333" android:layout_marginBottom="4dp"/>
+        <RadioGroup android:id="@+id/rgJenisKelamin" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="16dp">
+            <RadioButton android:id="@+id/rbLakiLaki" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Laki-laki" android:textSize="14sp" android:layout_marginEnd="24dp"/>
+            <RadioButton android:id="@+id/rbPerempuan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Perempuan" android:textSize="14sp"/>
+        </RadioGroup>
+        <!--  TOMBOL CEK  -->
+        <Button android:id="@+id/btnCek" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cek Proporsi Tubuh" android:textSize="15sp" android:textColor="#FFFFFF" android:backgroundTint="#3B5BDB" android:layout_marginBottom="8dp"/>
+        <!--  TOMBOL RESET  -->
+        <Button android:id="@+id/btnReset" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reset" android:textSize="14sp" android:textColor="#3B5BDB" android:backgroundTint="#FFFFFF" android:layout_marginBottom="20dp"/>
+        <!--  HASIL (tersembunyi awalnya)  -->
+        <LinearLayout android:id="@+id/layoutHasil" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="#FFFFFF" android:padding="16dp" android:layout_marginBottom="24dp" android:visibility="gone">
+
+            <TextView android:id="@+id/tvKategoriBMI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textSize="13sp" android:textStyle="bold" android:padding="6dp" android:layout_marginBottom="12dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nilai BMI" android:textSize="12sp" android:textColor="#888888"/>
+            <TextView android:id="@+id/tvNilaiBMI" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textSize="28sp" android:textStyle="bold" android:textColor="#3B5BDB" android:layout_marginBottom="12dp"/>
+            <!--  Berat Ideal  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Berat Badan Ideal" android:textSize="12sp" android:textColor="#888888"/>
+            <TextView android:id="@+id/tvBeratIdeal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textSize="20sp" android:textStyle="bold" android:textColor="#222222" android:layout_marginBottom="12dp"/>
+            <!--  Selisih  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Yang Perlu Dilakukan" android:textSize="12sp" android:textColor="#888888"/>
+            <TextView android:id="@+id/tvSelisih" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textSize="18sp" android:textStyle="bold" android:textColor="#222222" android:layout_marginBottom="12dp"/>
+            <!--  Kategori  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kategori" android:textSize="12sp" android:textColor="#888888"/>
+            <TextView android:id="@+id/tvKategoriLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-" android:textSize="16sp" android:textStyle="bold" android:textColor="#222222" android:layout_marginBottom="16dp"/>
+            <!--  Garis pemisah  -->
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#EEEEEE" android:layout_marginBottom="12dp"/>
+            <!--  Advice  -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Saran untuk Kamu" android:textSize="12sp" android:textColor="#3B5BDB" android:textStyle="bold" android:layout_marginBottom="6dp"/>
+            <TextView android:id="@+id/tvAdvice" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textSize="13sp" android:textColor="#444444" android:lineSpacingMultiplier="1.5"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
